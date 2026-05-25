@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RetroBooth</string>
+    <string name="btn_cabina">CABINA DE FOTOS</string>
+    <string name="btn_galeria">GALERÍA</string>
+    <string name="btn_creditos">CRÉDITOS</string>
+    <string name="btn_iniciar">INICIAR SESIÓN</string>
+    <string name="btn_eliminar">ELIMINAR</string>
+    <string name="listo">Listo para empezar</string>
+    <string name="foto_tomada">✓ Guardada</string>
+</resources>

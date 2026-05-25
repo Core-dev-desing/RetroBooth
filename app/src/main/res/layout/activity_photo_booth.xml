@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp">
+
+        <TextView
+            android:id="@+id/txtEstado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Listo para empezar"
+            android:textSize="12sp"
+            android:textColor="@color/softBrown"
+            android:letterSpacing="0.20"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/txtContador"
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:textAlignment="center"
+            android:layout_height="wrap_content"
+            android:text="●"
+            android:textSize="72sp"
+            android:textColor="@color/black"
+            android:fontFamily="serif"
+            android:layout_marginBottom="20dp"/>
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/frame_photo_retro"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imgPreview"
+                android:layout_width="240dp"
+                android:layout_height="320dp"
+                android:scaleType="centerCrop"
+                android:background="@color/placeholderBg"
+                android:contentDescription="Vista previa de foto"/>
+
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIniciar"
+            style="@style/RetroButton"
+            android:text="@string/btn_iniciar"
+            android:layout_marginTop="32dp"/>
+
+    </LinearLayout>
+
+    <!-- Flash overlay -->
+    <View
+        android:id="@+id/imgFlash"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFFFF"
+        android:visibility="gone"
+        android:elevation="10dp"/>
+
+</FrameLayout>

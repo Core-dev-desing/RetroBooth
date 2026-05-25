@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/cream">
+
+    <View
+        android:layout_width="120dp"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RETROBOOTH"
+        android:textSize="34sp"
+        android:textColor="@color/black"
+        android:letterSpacing="0.18"
+        android:fontFamily="serif"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/txtSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="cabina de fotos"
+        android:textSize="13sp"
+        android:textColor="@color/softBrown"
+        android:letterSpacing="0.22"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginBottom="48dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCabina"
+        style="@style/RetroButton"
+        android:text="@string/btn_cabina"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGaleria"
+        style="@style/RetroButton"
+        android:text="@string/btn_galeria"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCreditos"
+        style="@style/RetroButtonOutline"
+        android:text="@string/btn_creditos"/>
+
+    <View
+        android:layout_width="120dp"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_marginTop="48dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="est. 2025"
+        android:textSize="11sp"
+        android:textColor="@color/softBrown"
+        android:letterSpacing="0.15"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
